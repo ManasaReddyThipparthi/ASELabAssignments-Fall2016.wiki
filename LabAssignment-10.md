@@ -2,7 +2,7 @@ This web application that call Rest service and connects to Mongo DB and perform
 ## Wire Frames:
 ### Index Page:
 
-[[https://github.com/ManasaReddyThipparthi/ASELabAssignment-10/blob/master/Documentation/WireFrames/IndexPage.PNG]]
+[[https://github.com/ManasaReddyThipparthi/ASELabAssignments-Fall2016/blob/master/LabAssignment-10/Documentation/WireFrames/IndexPage.PNG]]
  
 ### Registration Page:
 
