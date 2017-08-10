@@ -137,12 +137,12 @@ This page scans the product and displays its particular product id. To scan the 
 
 ### Karma Connection:
 
-[[https://github.com/ManasaReddyThipparthi/ASELabAssignments-Fall2016/blob/master/LabAssignment-7/Documentation/TestCases/karma.PNG]]
+[[https://github.com/ManasaReddyThipparthi/ASELabAssignments-Fall2016/blob/master/LabAssignment-6/Documentation/TestCases/karma.PNG]]
 
 ### Success Test Case:
 
-[[https://github.com/ManasaReddyThipparthi/ASELabAssignments-Fall2016/blob/master/LabAssignment-7/Documentation/TestCases/SuccessTestCase.PNG]]
+[[https://github.com/ManasaReddyThipparthi/ASELabAssignments-Fall2016/blob/master/LabAssignment-6/Documentation/TestCases/SuccessTestCase.PNG]]
 
 ### Failure Test Case:
 
-[[https://github.com/ManasaReddyThipparthi/ASELabAssignments-Fall2016/blob/master/LabAssignment-7/Documentation/TestCases/FailureTestCase.PNG]]
+[[https://github.com/ManasaReddyThipparthi/ASELabAssignments-Fall2016/blob/master/LabAssignment-6/Documentation/TestCases/FailureTestCase.PNG]]
