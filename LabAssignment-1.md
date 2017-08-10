@@ -9,22 +9,15 @@ User class is linked to Account class which contains his profile details. User c
 
 [[https://github.com/ManasaReddyThipparthi/ASELabAssignments-Fall2016/blob/master/LabAssignment-1/Documentation/Chat%20Application.png]]
 
-https://drive.google.com/file/d/0B9JmtAK6zbcUVFhjcHBxY2Z2MW8/view?usp=sharing
-
 ### Create ZenHub Tool Account. Create a board, 3 iterations, at least 5 tasks and show the analytics Graph
 
 I have created 3 iterations Iteration 1, Iteration 2 and Iteration 3 and created 5 issues under each Iteration and generated the analytics graph
 
 [[https://github.com/ManasaReddyThipparthi/ASELabAssignments-Fall2016/blob/master/LabAssignment-1/Documentation/AnalyticGraph1.PNG]]
 
-https://drive.google.com/file/d/0B9JmtAK6zbcUeUlObUFMUzU2UlU/view?usp=sharing
-
 [[https://github.com/ManasaReddyThipparthi/ASELabAssignments-Fall2016/blob/master/LabAssignment-1/Documentation/AnalyticGraph2.PNG]]
-
-https://drive.google.com/file/d/0B9JmtAK6zbcUNGdnX1d3ajI2SWM/view?usp=sharing
 
 [[https://github.com/ManasaReddyThipparthi/ASELabAssignments-Fall2016/blob/master/LabAssignment-1/Documentation/AnalyticGraph3.PNG]]
 
-https://drive.google.com/file/d/0B9JmtAK6zbcUdmNvbTc2WVBZLVk/view?usp=sharing
 
 
